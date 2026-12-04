@@ -2,5 +2,6 @@
 # Bill Of Materials 
  |Part|Number Needed|Price|Source| 
  |----|----------|-----|-----|
-|Bus bar, 12 terminals, 1/4 in stud, with cover|1|$0.00||
-|Total: |1|$0.00| |
+|Bus bar, 12 terminals, 1/4 in stud, with cover, red|1|$0.00||
+|Bus bar, 12 terminals, 1/4 in stud, with cover, black|1|$0.00||
+|Total: |2|$0.00| |
